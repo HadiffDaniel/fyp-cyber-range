@@ -1,0 +1,151 @@
+heat_template_version: 2021-04-16
+
+description: >
+  Network Reconnaissance and Packet Analysis scenario. A Kali attacker scans
+  the group subnet; an Ubuntu analyst captures and identifies the scan traffic
+  arriving at its own interface; an Ubuntu victim runs web and SSH services as
+  the main target. Isolated per group, no router, subnet-only security group.
+
+parameters:
+  group_id:
+    type: string
+    constraints:
+      - allowed_pattern: "^[1-9][0-9]?$"
+  student_password:
+    type: string
+    hidden: true
+    default: CyberLab123
+  attacker_image:
+    type: string
+    default: kali-lab
+  target_image:
+    type: string
+    default: ubuntu-lab
+  attacker_flavor:
+    type: string
+    default: lab.attack
+  target_flavor:
+    type: string
+    default: lab.small
+
+resources:
+  net:
+    type: OS::Neutron::Net
+    properties:
+      name: { str_replace: { template: gGID-recon-net, params: { GID: { get_param: group_id } } } }
+
+  subnet:
+    type: OS::Neutron::Subnet
+    properties:
+      network: { get_resource: net }
+      ip_version: 4
+      cidr: { str_replace: { template: 10.10.GID.0/24, params: { GID: { get_param: group_id } } } }
+      gateway_ip: ""
+      enable_dhcp: true
+      allocation_pools:
+        - start: { str_replace: { template: 10.10.GID.100, params: { GID: { get_param: group_id } } } }
+          end:   { str_replace: { template: 10.10.GID.200, params: { GID: { get_param: group_id } } } }
+
+  secgroup:
+    type: OS::Neutron::SecurityGroup
+    properties:
+      name: { str_replace: { template: gGID-recon-sg, params: { GID: { get_param: group_id } } } }
+      rules:
+        - direction: ingress
+          remote_ip_prefix: { str_replace: { template: 10.10.GID.0/24, params: { GID: { get_param: group_id } } } }
+        - direction: egress
+          remote_ip_prefix: { str_replace: { template: 10.10.GID.0/24, params: { GID: { get_param: group_id } } } }
+
+  attacker_port:
+    type: OS::Neutron::Port
+    properties:
+      network: { get_resource: net }
+      security_groups: [ { get_resource: secgroup } ]
+      fixed_ips:
+        - subnet: { get_resource: subnet }
+          ip_address: { str_replace: { template: 10.10.GID.10, params: { GID: { get_param: group_id } } } }
+
+  analyst_port:
+    type: OS::Neutron::Port
+    properties:
+      network: { get_resource: net }
+      security_groups: [ { get_resource: secgroup } ]
+      fixed_ips:
+        - subnet: { get_resource: subnet }
+          ip_address: { str_replace: { template: 10.10.GID.20, params: { GID: { get_param: group_id } } } }
+
+  victim_port:
+    type: OS::Neutron::Port
+    properties:
+      network: { get_resource: net }
+      security_groups: [ { get_resource: secgroup } ]
+      fixed_ips:
+        - subnet: { get_resource: subnet }
+          ip_address: { str_replace: { template: 10.10.GID.30, params: { GID: { get_param: group_id } } } }
+
+  attacker:
+    type: OS::Nova::Server
+    properties:
+      name: { str_replace: { template: gGID-recon-attacker, params: { GID: { get_param: group_id } } } }
+      image: { get_param: attacker_image }
+      flavor: { get_param: attacker_flavor }
+      networks: [ { port: { get_resource: attacker_port } } ]
+      config_drive: true
+      user_data_format: RAW
+      user_data:
+        str_replace:
+          template: |
+            #cloud-config
+            hostname: attacker
+            password: PASS
+            chpasswd: { expire: false }
+            ssh_pwauth: true
+          params: { PASS: { get_param: student_password } }
+
+  analyst:
+    type: OS::Nova::Server
+    properties:
+      name: { str_replace: { template: gGID-recon-analyst, params: { GID: { get_param: group_id } } } }
+      image: { get_param: target_image }
+      flavor: { get_param: target_flavor }
+      networks: [ { port: { get_resource: analyst_port } } ]
+      config_drive: true
+      user_data_format: RAW
+      user_data:
+        str_replace:
+          template: |
+            #cloud-config
+            hostname: analyst
+            password: PASS
+            chpasswd: { expire: false }
+            ssh_pwauth: true
+          params: { PASS: { get_param: student_password } }
+
+  victim:
+    type: OS::Nova::Server
+    properties:
+      name: { str_replace: { template: gGID-recon-victim, params: { GID: { get_param: group_id } } } }
+      image: { get_param: target_image }
+      flavor: { get_param: target_flavor }
+      networks: [ { port: { get_resource: victim_port } } ]
+      config_drive: true
+      user_data_format: RAW
+      user_data:
+        str_replace:
+          template: |
+            #cloud-config
+            hostname: victim
+            password: PASS
+            chpasswd: { expire: false }
+            ssh_pwauth: true
+            runcmd:
+              - systemctl enable --now apache2
+          params: { PASS: { get_param: student_password } }
+
+outputs:
+  attacker_ip:
+    value: { get_attr: [attacker_port, fixed_ips, 0, ip_address] }
+  analyst_ip:
+    value: { get_attr: [analyst_port, fixed_ips, 0, ip_address] }
+  victim_ip:
+    value: { get_attr: [victim_port, fixed_ips, 0, ip_address] }
