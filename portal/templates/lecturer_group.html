@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% set refresh = 10 if stack and stack.status.endswith('IN_PROGRESS') else None %}
+{% block title %}{{ group.name }}{% endblock %}
+{% block content %}
+<p><a href="{{ url_for('lecturer') }}">← All groups</a></p>
+<div class="page-head"><h1>{{ group.name }}</h1></div>
+
+{% if stack %}
+  {% set sc = SCENARIOS[stack.key] %}
+  <div class="card">
+    <div class="status-row">
+      <h2>{{ sc.name }}</h2>
+      <span class="badge badge-{{ status_label(stack.status) | lower | replace(' ', '-') }}">{{ status_label(stack.status) }}</span>
+    </div>
+    <p class="muted">Deployed by {{ group.deployed_by or '—' }} at {{ group.deployed_at or '—' }}.</p>
+    {% include "_vms.html" %}
+    <form method="post" action="{{ url_for('lecturer_reset', gid=group.id) }}"
+          onsubmit="return confirm('Reset {{ group.name }}? All of its VMs will be deleted.');">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <input type="hidden" name="back" value="{{ url_for('lecturer_group', gid=group.id) }}">
+      <button class="btn btn-danger">Reset environment</button>
+    </form>
+  </div>
+{% else %}
+  <p class="muted">No environment is running for this group.</p>
+{% endif %}
+
+<h2>Evaluate</h2>
+<div class="card">
+  <form method="post" action="{{ url_for('lecturer_evaluate', gid=group.id) }}" class="eval-form">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label>Scenario
+      <select name="scenario">
+        {% for key, sc in SCENARIOS.items() %}
+          <option value="{{ key }}" {% if stack and stack.key == key %}selected{% endif %}>{{ sc.name }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <fieldset>
+      <legend>Checklist</legend>
+      {% for item in checklist %}
+        <label class="check"><input type="checkbox" name="check{{ loop.index0 }}"> {{ item }}</label>
+      {% endfor %}
+    </fieldset>
+    <label>Result
+      <select name="verdict">{% for v in verdicts %}<option>{{ v }}</option>{% endfor %}</select>
+    </label>
+    <label>Comments <textarea name="comments" rows="3"></textarea></label>
+    <button class="btn btn-primary">Save evaluation</button>
+  </form>
+</div>
+
+{% if evaluations %}
+<h2>History</h2>
+<table class="table">
+  <thead><tr><th>When</th><th>Scenario</th><th>Checklist</th><th>Result</th><th>Comments</th><th>By</th></tr></thead>
+  <tbody>
+  {% for e in evaluations %}
+    <tr>
+      <td>{{ e.created_at }}</td>
+      <td>{{ SCENARIOS[e.scenario].name }}</td>
+      <td>{{ e.checklist.values() | select | list | length }}/{{ e.checklist | length }}</td>
+      <td><span class="badge badge-verdict-{{ e.verdict | lower | replace(' ', '-') }}">{{ e.verdict }}</span></td>
+      <td>{{ e.comments or '' }}</td>
+      <td>{{ e.evaluator }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

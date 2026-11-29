@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Audit log{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Audit log</h1>
+  <p class="muted">Latest 300 events: logins, deployments, console access, evaluations and resets.</p>
+</div>
+<table class="table">
+  <thead><tr><th>Time</th><th>User</th><th>Action</th><th>Detail</th><th>From</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+    <tr class="{{ 'warn' if r.action == 'login_failed' else '' }}">
+      <td class="mono">{{ r.ts }}</td><td>{{ r.username or '—' }}</td>
+      <td>{{ r.action }}</td><td>{{ r.detail or '' }}</td><td class="mono">{{ r.ip }}</td>
+    </tr>
+  {% else %}
+    <tr><td colspan="5" class="muted">No events yet.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

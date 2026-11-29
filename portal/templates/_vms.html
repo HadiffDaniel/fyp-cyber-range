@@ -1,0 +1,24 @@
+{# Shared VM table. Needs: stack, vms, group (for vm_password). #}
+{% set sc = SCENARIOS[stack.key] %}
+<table class="table">
+  <thead><tr><th>Role</th><th>OS</th><th>IP address</th><th>Login</th><th>Status</th><th></th></tr></thead>
+  <tbody>
+  {% for vm in vms %}
+    {% set r = (sc.roles | selectattr('role', 'equalto', vm.role) | list | first) %}
+    <tr>
+      <td><span class="role role-{{ vm.role }}">{{ vm.role }}</span></td>
+      <td>{{ r.os if r else '' }}</td>
+      <td class="mono">{{ vm.ip }}</td>
+      <td class="mono">{{ r.user if r else '' }} / {{ group.vm_password or '—' }}</td>
+      <td>{{ vm.status }}</td>
+      <td>
+        {% if vm.status == 'ACTIVE' %}
+          <a class="btn btn-small" href="{{ url_for('console', server_name=vm.name) }}" target="_blank" rel="noopener">Open console</a>
+        {% endif %}
+      </td>
+    </tr>
+  {% else %}
+    <tr><td colspan="6" class="muted">VMs are being created…</td></tr>
+  {% endfor %}
+  </tbody>
+</table>

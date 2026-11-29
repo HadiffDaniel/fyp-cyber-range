@@ -1,0 +1,6 @@
+instance/
+*.db
+clouds.yaml
+__pycache__/
+*.pyc
+portal-venv/

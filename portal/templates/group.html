@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% set refresh = 10 if stack and stack.status.endswith('IN_PROGRESS') else None %}
+{% block title %}{{ group.name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ group.name }}</h1>
+  <p class="muted">Members: {% for m in members %}{{ m.full_name }}{% if not loop.last %}, {% endif %}{% endfor %}</p>
+</div>
+
+{% if not stack %}
+  <h2>Choose a training scenario</h2>
+  <p class="muted">Your group gets its own isolated network (10.10.{{ group.id }}.0/24). Agree on roles before you start.</p>
+  <div class="cards">
+    {% for key, sc in SCENARIOS.items() %}
+    <div class="card scenario">
+      <h3>{{ sc.name }}</h3>
+      <p>{{ sc.summary }}</p>
+      <ul class="roles">
+        {% for r in sc.roles %}<li><span class="role role-{{ r.role }}">{{ r.role }}</span> {{ r.os }}</li>{% endfor %}
+      </ul>
+      <form method="post" action="{{ url_for('group_deploy') }}">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <input type="hidden" name="scenario" value="{{ key }}">
+        <button class="btn btn-primary">Deploy</button>
+      </form>
+    </div>
+    {% endfor %}
+  </div>
+{% else %}
+  {% set sc = SCENARIOS[stack.key] %}
+  <div class="card">
+    <div class="status-row">
+      <h2>{{ sc.name }}</h2>
+      <span class="badge badge-{{ status_label(stack.status) | lower | replace(' ', '-') }}">{{ status_label(stack.status) }}</span>
+    </div>
+    <p class="muted">Deployed by {{ group.deployed_by or '—' }} at {{ group.deployed_at or '—' }}.
+      {% if refresh %}This page refreshes every {{ refresh }} seconds.{% endif %}</p>
+    {% if stack.status == 'CREATE_FAILED' %}
+      <p class="flash flash-error">Deployment failed. Ask your lecturer to reset the environment.</p>
+    {% endif %}
+    {% include "_vms.html" %}
+  </div>
+
+  <h2>Tasks</h2>
+  <div class="cards">
+    {% for r in sc.roles %}
+    <div class="card">
+      <h3><span class="role role-{{ r.role }}">{{ r.role }}</span> · 10.10.{{ group.id }}.{{ r.host }}</h3>
+      <p>{{ r.task }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="muted">When you are finished, tell your lecturer. Only the lecturer can evaluate and reset the environment.</p>
+{% endif %}
+
+{% if evaluation %}
+  <h2>Latest evaluation</h2>
+  <div class="card">
+    <div class="status-row">
+      <h3>{{ SCENARIOS[evaluation.scenario].name }}</h3>
+      <span class="badge badge-verdict-{{ evaluation.verdict | lower | replace(' ', '-') }}">{{ evaluation.verdict }}</span>
+    </div>
+    <ul class="checklist">
+      {% for item, ok in evaluation.checklist.items() %}<li class="{{ 'ok' if ok else 'no' }}">{{ '✓' if ok else '✗' }} {{ item }}</li>{% endfor %}
+    </ul>
+    {% if evaluation.comments %}<p>{{ evaluation.comments }}</p>{% endif %}
+    <p class="muted">By {{ evaluation.evaluator }} on {{ evaluation.created_at }}</p>
+  </div>
+{% endif %}
+{% endblock %}
