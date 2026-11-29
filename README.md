@@ -60,3 +60,14 @@ Secrets (`passwords.yml`, `clouds.yaml`) are excluded via `.gitignore`.
 - [ ] Scenario images and Heat templates
 - [ ] Cyber Range Management Portal
 - [ ] Isolation, provisioning and reset testing
+
+## Build mode vs lab mode
+
+| | Build mode (updates, image pulls) | Lab mode (classes, tests) |
+|---|---|---|
+| PC1 | `sudo nft delete table ip lab_guard && sudo nft -f /etc/nftables-build-nat.conf` | `sudo nft delete table ip build_nat; sudo systemctl restart cyberrange-lab-guard` |
+| PC5 | `sudo cp ~/netplan-build-backup.yaml /etc/netplan/01-cyberrange.yaml && sudo netplan apply` | netplan `network/netplan/pc5-jump.yaml` (no default route) |
+
+After a reboot PC1 starts in lab mode (`cyberrange-lab-guard` service; build NAT is not persistent).
+PC5 firewall: `deploy/pc5/nftables.conf` (nftables service enabled) allows only SSH from VLAN 30,
+DHCP, DNS and HTTP/HTTPS from students, and drops everything else.

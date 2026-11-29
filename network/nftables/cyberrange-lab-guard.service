@@ -1,0 +1,11 @@
+[Unit]
+Description=Cyber range lab-mode forwarding guard
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/nft -f /etc/nftables-lab-guard.conf
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
