@@ -1,0 +1,30 @@
+2026-12-10 07:06:58Z [g7-arp]: CREATE_IN_PROGRESS  Stack CREATE started
+2026-12-10 07:06:59Z [g7-arp.net]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:06:59Z [g7-arp.net]: CREATE_COMPLETE  state changed
+2026-12-10 07:06:59Z [g7-arp.subnet]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:06:59Z [g7-arp.subnet]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:00Z [g7-arp.attacker_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:07:00Z [g7-arp.victim_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:07:00Z [g7-arp.defender_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:07:00Z [g7-arp.attacker_port]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:00Z [g7-arp.victim_port]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:00Z [g7-arp.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:07:00Z [g7-arp.victim]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:07:00Z [g7-arp.defender_port]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:01Z [g7-arp.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:07:17Z [g7-arp.attacker]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:17Z [g7-arp.victim]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:20Z [g7-arp.defender]: CREATE_COMPLETE  state changed
+2026-12-10 07:07:20Z [g7-arp]: CREATE_COMPLETE  Stack CREATE completed successfully
++---------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Field               | Value                                                                                                                                                                                                                                                                           |
++---------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| id                  | 45444035-730d-41d9-9f8e-cbdd7770e7fa                                                                                                                                                                                                                                            |
+| stack_name          | g7-arp                                                                                                                                                                                                                                                                          |
+| description         | ARP Spoofing and Detection scenario. One isolated network per group with a Kali attacker, an Ubuntu defender and an Ubuntu victim. No router, so traffic cannot leave the group network. Port security is disabled on this network only, so ARP spoofing is possible inside it. |
+|                     |                                                                                                                                                                                                                                                                                 |
+| creation_time       | 2026-12-10T07:06:58Z                                                                                                                                                                                                                                                            |
+| updated_time        | None                                                                                                                                                                                                                                                                            |
+| stack_status        | CREATE_COMPLETE                                                                                                                                                                                                                                                                 |
+| stack_status_reason | Stack CREATE completed successfully                                                                                                                                                                                                                                             |
++---------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

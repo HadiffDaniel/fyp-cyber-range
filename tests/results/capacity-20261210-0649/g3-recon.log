@@ -1,0 +1,32 @@
+2026-12-10 06:54:14Z [g3-recon]: CREATE_IN_PROGRESS  Stack CREATE started
+2026-12-10 06:54:14Z [g3-recon.net]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:15Z [g3-recon.net]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:15Z [g3-recon.subnet]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:15Z [g3-recon.subnet]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:16Z [g3-recon.secgroup]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:16Z [g3-recon.secgroup]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:16Z [g3-recon.analyst_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:16Z [g3-recon.victim_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:16Z [g3-recon.attacker_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:17Z [g3-recon.victim_port]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:17Z [g3-recon.attacker_port]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:17Z [g3-recon.victim]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:17Z [g3-recon.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:17Z [g3-recon.analyst_port]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:17Z [g3-recon.analyst]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:54:39Z [g3-recon.victim]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:41Z [g3-recon.attacker]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:43Z [g3-recon.analyst]: CREATE_COMPLETE  state changed
+2026-12-10 06:54:43Z [g3-recon]: CREATE_COMPLETE  Stack CREATE completed successfully
++---------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Field               | Value                                                                                                                                                                                                                                                                                                            |
++---------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| id                  | 22e76040-5be2-462a-9387-e224fd064d1b                                                                                                                                                                                                                                                                             |
+| stack_name          | g3-recon                                                                                                                                                                                                                                                                                                         |
+| description         | Network Reconnaissance and Packet Analysis scenario. A Kali attacker scans the group subnet; an Ubuntu analyst captures and identifies the scan traffic arriving at its own interface; an Ubuntu victim runs web and SSH services as the main target. Isolated per group, no router, subnet-only security group. |
+|                     |                                                                                                                                                                                                                                                                                                                  |
+| creation_time       | 2026-12-10T06:54:14Z                                                                                                                                                                                                                                                                                             |
+| updated_time        | None                                                                                                                                                                                                                                                                                                             |
+| stack_status        | CREATE_COMPLETE                                                                                                                                                                                                                                                                                                  |
+| stack_status_reason | Stack CREATE completed successfully                                                                                                                                                                                                                                                                              |
++---------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,4 @@
+group,stack,status,create_seconds
+6,g6-recon,CREATE_COMPLETE,50.8
+7,g7-arp,CREATE_COMPLETE,29.9
+8,g8-dos,CREATE_FAILED,93.5

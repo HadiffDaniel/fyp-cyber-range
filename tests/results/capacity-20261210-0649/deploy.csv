@@ -1,0 +1,6 @@
+group,stack,status,create_seconds
+1,g1-arp,CREATE_COMPLETE,43.8
+2,g2-dos,CREATE_COMPLETE,31.7
+3,g3-recon,CREATE_COMPLETE,37.4
+4,g4-arp,CREATE_COMPLETE,101.8
+5,g5-dos,CREATE_COMPLETE,54.6

@@ -1,0 +1,32 @@
+2026-12-10 06:59:45Z [g5-dos]: CREATE_IN_PROGRESS  Stack CREATE started
+2026-12-10 06:59:45Z [g5-dos.net]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:45Z [g5-dos.net]: CREATE_COMPLETE  state changed
+2026-12-10 06:59:46Z [g5-dos.subnet]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:46Z [g5-dos.subnet]: CREATE_COMPLETE  state changed
+2026-12-10 06:59:46Z [g5-dos.secgroup]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:47Z [g5-dos.secgroup]: CREATE_COMPLETE  state changed
+2026-12-10 06:59:47Z [g5-dos.victim_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:47Z [g5-dos.defender_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:47Z [g5-dos.attacker_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:48Z [g5-dos.victim_port]: CREATE_COMPLETE  state changed
+2026-12-10 06:59:48Z [g5-dos.defender_port]: CREATE_COMPLETE  state changed
+2026-12-10 06:59:48Z [g5-dos.victim]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:48Z [g5-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 06:59:48Z [g5-dos.attacker_port]: CREATE_COMPLETE  state changed
+2026-12-10 06:59:48Z [g5-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:00:09Z [g5-dos.victim]: CREATE_COMPLETE  state changed
+2026-12-10 07:00:11Z [g5-dos.defender]: CREATE_COMPLETE  state changed
+2026-12-10 07:00:34Z [g5-dos.attacker]: CREATE_COMPLETE  state changed
+2026-12-10 07:00:34Z [g5-dos]: CREATE_COMPLETE  Stack CREATE completed successfully
++---------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Field               | Value                                                                                                                                                                                                                                                                                                |
++---------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| id                  | 44c046b0-3524-4d4e-b49e-da708ac12d27                                                                                                                                                                                                                                                                 |
+| stack_name          | g5-dos                                                                                                                                                                                                                                                                                               |
+| description         | Denial of Service attack and defence scenario. One isolated network per group with a Kali attacker, an Ubuntu defender and an Ubuntu victim running a web server. No router, so traffic cannot leave the group network. Port security stays on; a security group limits traffic to the group subnet. |
+|                     |                                                                                                                                                                                                                                                                                                      |
+| creation_time       | 2026-12-10T06:59:44Z                                                                                                                                                                                                                                                                                 |
+| updated_time        | None                                                                                                                                                                                                                                                                                                 |
+| stack_status        | CREATE_COMPLETE                                                                                                                                                                                                                                                                                      |
+| stack_status_reason | Stack CREATE completed successfully                                                                                                                                                                                                                                                                  |
++---------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

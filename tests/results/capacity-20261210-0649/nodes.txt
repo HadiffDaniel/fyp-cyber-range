@@ -1,0 +1,130 @@
+===== after group 0 at 06:49:44 =====
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| ID                                   | Hypervisor Hostname | Hypervisor Type | Host IP       | State |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| 3e7e11f3-a400-55ec-aa49-67ae42d9fe7b | pc4-cmp             | QEMU            | 192.168.10.14 | up    |
+| 916f5ce9-8495-5f8c-ab8b-9da1e864542c | pc3-cmp             | QEMU            | 192.168.10.13 | up    |
+| dd428826-0989-5935-a056-d0b5cf55fe59 | pc2-cmp             | QEMU            | 192.168.10.12 | up    |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+pc4-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7834        1345        5966           2         790        6489
+Swap:           4095           0        4095
+0.20 0.05 0.02 1/551 16580
+oom_kills=0
+pc3-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7830        1357        5880           2         867        6473
+Swap:           4095           0        4095
+0.03 0.05 0.02 1/563 16572
+oom_kills=0
+pc2-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:           15891        1460       12696           2        2082       14431
+Swap:           4095           0        4095
+0.19 0.76 0.57 1/606 38164
+oom_kills=0
+===== after group 1 at 06:52:02 =====
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| ID                                   | Hypervisor Hostname | Hypervisor Type | Host IP       | State |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| 3e7e11f3-a400-55ec-aa49-67ae42d9fe7b | pc4-cmp             | QEMU            | 192.168.10.14 | up    |
+| 916f5ce9-8495-5f8c-ab8b-9da1e864542c | pc3-cmp             | QEMU            | 192.168.10.13 | up    |
+| dd428826-0989-5935-a056-d0b5cf55fe59 | pc2-cmp             | QEMU            | 192.168.10.12 | up    |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+pc3-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7830        1339        5897           2         868        6491
+Swap:           4095           0        4095
+0.01 0.04 0.01 1/594 17608
+oom_kills=0
+pc2-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:           15891        2994       11128           2        2117       12897
+Swap:           4095           0        4095
+1.85 1.51 0.89 1/716 39751
+oom_kills=0
+pc4-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7834        1325        5985           2         791        6509
+Swap:           4095           0        4095
+0.02 0.03 0.00 1/582 17593
+oom_kills=0
+===== after group 2 at 06:54:09 =====
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| ID                                   | Hypervisor Hostname | Hypervisor Type | Host IP       | State |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| 3e7e11f3-a400-55ec-aa49-67ae42d9fe7b | pc4-cmp             | QEMU            | 192.168.10.14 | up    |
+| 916f5ce9-8495-5f8c-ab8b-9da1e864542c | pc3-cmp             | QEMU            | 192.168.10.13 | up    |
+| dd428826-0989-5935-a056-d0b5cf55fe59 | pc2-cmp             | QEMU            | 192.168.10.12 | up    |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+pc2-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:           15891        4478        9639           2        2122       11413
+Swap:           4095           0        4095
+2.24 2.09 1.20 1/770 41223
+oom_kills=0
+pc4-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7834        1334        5976           2         791        6500
+Swap:           4095           0        4095
+0.06 0.05 0.01 1/618 18496
+oom_kills=0
+pc3-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7830        1350        5887           2         868        6480
+Swap:           4095           0        4095
+0.01 0.03 0.00 1/629 18496
+oom_kills=0
+===== after group 3 at 06:56:22 =====
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| ID                                   | Hypervisor Hostname | Hypervisor Type | Host IP       | State |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| 3e7e11f3-a400-55ec-aa49-67ae42d9fe7b | pc4-cmp             | QEMU            | 192.168.10.14 | up    |
+| 916f5ce9-8495-5f8c-ab8b-9da1e864542c | pc3-cmp             | QEMU            | 192.168.10.13 | up    |
+| dd428826-0989-5935-a056-d0b5cf55fe59 | pc2-cmp             | QEMU            | 192.168.10.12 | up    |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+pc3-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7830        1347        5889           2         868        6483
+Swap:           4095           0        4095
+0.01 0.03 0.00 1/660 19395
+oom_kills=0
+pc4-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7834        1323        5986           2         792        6510
+Swap:           4095           0        4095
+0.00 0.03 0.00 1/651 19396
+oom_kills=0
+pc2-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:           15891        5947        8165           3        2128        9944
+Swap:           4095           0        4095
+1.79 2.14 1.35 4/826 42806
+oom_kills=0
+===== after group 4 at 06:59:39 =====
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| ID                                   | Hypervisor Hostname | Hypervisor Type | Host IP       | State |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+| 3e7e11f3-a400-55ec-aa49-67ae42d9fe7b | pc4-cmp             | QEMU            | 192.168.10.14 | up    |
+| 916f5ce9-8495-5f8c-ab8b-9da1e864542c | pc3-cmp             | QEMU            | 192.168.10.13 | up    |
+| dd428826-0989-5935-a056-d0b5cf55fe59 | pc2-cmp             | QEMU            | 192.168.10.12 | up    |
++--------------------------------------+---------------------+-----------------+---------------+-------+
+pc3-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7830        2976        4225           2         906        4853
+Swap:           4095           0        4095
+0.34 0.34 0.13 1/739 21405
+oom_kills=0
+pc2-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:           15891        5954        8156           3        2128        9937
+Swap:           4095           0        4095
+0.42 1.23 1.13 1/837 44380
+oom_kills=0
+pc4-cmp | CHANGED | rc=0 >>
+               total        used        free      shared  buff/cache   available
+Mem:            7834        1313        5966           2         823        6521
+Swap:           4095           0        4095
+0.18 0.10 0.03 1/688 20834
+oom_kills=0

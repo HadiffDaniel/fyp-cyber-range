@@ -1,0 +1,1657 @@
+Linux 6.8.0-147-generic (pc4-cmp) 	12/10/2026 	_x86_64_	(4 CPU)
+
+07:04:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:32 AM     all      2.52      0.00      0.96      0.05      0.00     96.48
+
+07:04:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:32 AM   5269452   5871020   1782532     22.22     68044    736156   9631836     78.84   2196900    216788       860
+
+07:04:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:32 AM   4194300         0      0.00         0      0.00
+
+07:04:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:37 AM     all      2.68      0.00      1.11      0.00      0.00     96.20
+
+07:04:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:37 AM   5284612   5886200   1767184     22.03     68052    736164   9665940     79.12   2198548    216800       916
+
+07:04:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:37 AM   4194300         0      0.00         0      0.00
+
+07:04:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:42 AM     all      2.07      0.00      0.45      0.05      0.00     97.43
+
+07:04:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:42 AM   5284768   5886372   1767016     22.02     68060    736168   9666000     79.12   2198852    216816       776
+
+07:04:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:42 AM   4194300         0      0.00         0      0.00
+
+07:04:42 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:47 AM     all      3.99      0.00      1.46      0.05      0.00     94.49
+
+07:04:42 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:47 AM   5298628   5900508   1752552     21.84     68088    736420   9694500     79.35   2203228    217072       328
+
+07:04:42 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:47 AM   4194300         0      0.00         0      0.00
+
+07:04:47 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:52 AM     all     14.85      0.00      9.29      0.82      0.00     75.05
+
+07:04:47 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:52 AM   4930700   5640148   2010092     25.05     68116    842492  11981584     98.07   2428664    323088    106712
+
+07:04:47 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:52 AM   4194300         0      0.00         0      0.00
+
+07:04:52 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:57 AM     all     19.75      0.00      7.78      1.18      0.00     71.29
+
+07:04:52 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:57 AM   4375248   5565112   2077364     25.89     68148   1316368  12041560     98.56   2496028    797028    502520
+
+07:04:52 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:57 AM   4194300         0      0.00         0      0.00
+
+07:04:57 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:02 AM     all     26.52      0.00      9.76     15.62      0.00     48.10
+
+07:04:57 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:02 AM   3515588   5285260   2346500     29.25     68428   1887976  12666796    103.68   2763972   1368716    318428
+
+07:04:57 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:02 AM   4194300         0      0.00         0      0.00
+
+07:05:02 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:07 AM     all     30.33      0.00     10.89     16.41      0.00     42.38
+
+07:05:02 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:07 AM   3405424   5200544   2430252     30.29     68684   1912512  12845088    105.14   2838364   1393720       440
+
+07:05:02 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:07 AM   4194300         0      0.00         0      0.00
+
+07:05:07 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:12 AM     all     18.05      0.00      9.30      3.24      0.00     69.41
+
+07:05:07 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:12 AM   4568560   5174432   2473332     30.83     68824    739152  15133084    123.87   2878112    220372      2176
+
+07:05:07 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:12 AM   4194300         0      0.00         0      0.00
+
+07:05:12 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:17 AM     all     36.31      0.00     16.56      2.95      0.00     44.18
+
+07:05:12 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:17 AM   4163276   4769216   2878600     35.88     68916    739112  15298668    125.22   3284920    220424      1364
+
+07:05:12 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:17 AM   4194300         0      0.00         0      0.00
+
+07:05:17 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:22 AM     all     46.70      0.00      4.73      3.76      0.00     44.82
+
+07:05:17 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:22 AM   3892928   4499248   3147636     39.23     69148    739260  16227820    132.83   3562248    220676      1280
+
+07:05:17 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:22 AM   4194300         0      0.00         0      0.00
+
+07:05:22 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:27 AM     all     39.43      0.00      5.95      3.81      0.00     50.81
+
+07:05:22 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:27 AM   3709780   4316860   3329696     41.50     69908    739292  16234000    132.88   3732788    221436      1344
+
+07:05:22 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:27 AM   4194300         0      0.00         0      0.00
+
+07:05:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:32 AM     all     15.15      0.00      1.52      1.27      0.00     82.06
+
+07:05:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:32 AM   3679412   4286796   3359804     41.88     70180    739296  16097960    131.77   3770304    221744      1496
+
+07:05:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:32 AM   4194300         0      0.00         0      0.00
+
+07:05:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:37 AM     all      2.79      0.00      1.68      0.25      0.00     95.27
+
+07:05:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:37 AM   3683172   4290600   3356120     41.83     70220    739300  16097960    131.77   3771368    221788      1592
+
+07:05:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:37 AM   4194300         0      0.00         0      0.00
+
+07:05:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:42 AM     all      1.17      0.00      0.61      0.05      0.00     98.17
+
+07:05:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:42 AM   3683676   4291120   3355808     41.83     70236    739300  15712936    128.61   3770824    221804      1628
+
+07:05:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:42 AM   4194300         0      0.00         0      0.00
+
+07:05:42 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:47 AM     all      1.42      0.00      0.41      0.10      0.00     98.07
+
+07:05:42 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:47 AM   3683424   4290884   3356024     41.83     70252    739300  15631016    127.94   3770748    221820       408
+
+07:05:42 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:47 AM   4194300         0      0.00         0      0.00
+
+07:05:47 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:52 AM     all      1.32      0.00      0.61      0.10      0.00     97.98
+
+07:05:47 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:52 AM   3683676   4291160   3355912     41.83     70264    739312  15450792    126.47   3770480    221844       380
+
+07:05:47 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:52 AM   4194300         0      0.00         0      0.00
+
+07:05:52 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:57 AM     all      1.98      0.00      0.81      0.10      0.00     97.10
+
+07:05:52 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:57 AM   3683676   4291168   3355720     41.83     70272    739312  15409832    126.13   3769668    221852       424
+
+07:05:52 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:57 AM   4194300         0      0.00         0      0.00
+
+07:05:57 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:02 AM     all      1.47      0.00      0.56      0.10      0.00     97.88
+
+07:05:57 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:02 AM   3683928   4291428   3355492     41.82     70280    739312  15393448    126.00   3769668    221860       420
+
+07:05:57 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:02 AM   4194300         0      0.00         0      0.00
+
+07:06:02 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:07 AM     all      2.74      0.00      1.93      0.15      0.00     95.18
+
+07:06:02 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:07 AM   3676280   4283816   3363192     41.92     70296    739344  15327912    125.46   3770540    221880       496
+
+07:06:02 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:07 AM   4194300         0      0.00         0      0.00
+
+07:06:07 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:12 AM     all      1.21      0.00      0.51      0.10      0.00     98.18
+
+07:06:07 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:12 AM   3676532   4284084   3362992     41.92     70304    739348  15278760    125.06   3770492    221896       488
+
+07:06:07 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:12 AM   4194300         0      0.00         0      0.00
+
+07:06:12 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:17 AM     all      1.32      0.00      0.51      0.05      0.00     98.13
+
+07:06:12 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:17 AM   3679928   4287488   3359760     41.88     70312    739348  15164072    124.12   3770340    221904       232
+
+07:06:12 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:17 AM   4194300         0      0.00         0      0.00
+
+07:06:17 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:22 AM     all      1.01      0.00      0.46      0.05      0.00     98.48
+
+07:06:17 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:22 AM   3679928   4287500   3359860     41.88     70324    739348  15131304    123.85   3770292    221916       344
+
+07:06:17 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:22 AM   4194300         0      0.00         0      0.00
+
+07:06:22 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:27 AM     all      3.60      0.00      1.88      0.05      0.00     94.48
+
+07:06:22 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:27 AM   3685568   4293156   3354316     41.81     70332    739356  15065768    123.32   3769528    221932       224
+
+07:06:22 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:27 AM   4194300         0      0.00         0      0.00
+
+07:06:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:32 AM     all      1.57      0.00      0.41      0.05      0.00     97.97
+
+07:06:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:32 AM   3685568   4293172   3354312     41.81     70340    739364  15061708    123.28   3769360    221948       332
+
+07:06:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:32 AM   4194300         0      0.00         0      0.00
+
+07:06:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:37 AM     all      2.58      0.00      1.41      0.15      0.00     95.86
+
+07:06:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:37 AM   3690808   4298420   3349192     41.75     70356    739364  15125196    123.80   3770556    221964       112
+
+07:06:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:37 AM   4194300         0      0.00         0      0.00
+
+07:06:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:42 AM     all      1.07      0.00      0.41      0.05      0.00     98.48
+
+07:06:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:42 AM   3690560   4298176   3349440     41.75     70364    739368  15117004    123.74   3770504    221976       208
+
+07:06:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:42 AM   4194300         0      0.00         0      0.00
+
+07:06:42 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:47 AM     all      1.27      0.00      0.46      0.05      0.00     98.23
+
+07:06:42 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:47 AM   3690560   4298184   3349692     41.75     70372    739368  15084236    123.47   3770344    221984       352
+
+07:06:42 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:47 AM   4194300         0      0.00         0      0.00
+
+07:06:47 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:52 AM     all      1.17      0.00      0.35      0.05      0.00     98.43
+
+07:06:47 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:52 AM   3690560   4298192   3349676     41.75     70384    739372  15088332    123.50   3770364    221992       404
+
+07:06:47 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:52 AM   4194300         0      0.00         0      0.00
+
+07:06:52 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:57 AM     all      4.41      0.00      1.77      0.00      0.00     93.82
+
+07:06:52 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:57 AM   3661956   4269732   3377992     42.10     70392    739512  15085216    123.48   3772760    222008       680
+
+07:06:52 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:57 AM   4194300         0      0.00         0      0.00
+
+07:06:57 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:02 AM     all      1.87      0.00      0.46      0.10      0.00     97.57
+
+07:06:57 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:02 AM   3678180   4285976   3361728     41.90     70404    739516  15085320    123.48   3772856    222028       732
+
+07:06:57 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:02 AM   4194300         0      0.00         0      0.00
+
+07:07:02 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:07 AM     all      2.49      0.00      1.27      0.00      0.00     96.25
+
+07:07:02 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:07 AM   3682352   4290188   3357488     41.85     70412    739516  15060768    123.28   3773696    222036       772
+
+07:07:02 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:07 AM   4194300         0      0.00         0      0.00
+
+07:07:07 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:12 AM     all      1.37      0.00      0.41      0.10      0.00     98.13
+
+07:07:07 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:12 AM   3682352   4290196   3357564     41.85     70420    739524  15052576    123.21   3773672    222044       828
+
+07:07:07 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:12 AM   4194300         0      0.00         0      0.00
+
+07:07:12 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:17 AM     all      1.88      0.00      0.56      0.05      0.00     97.52
+
+07:07:12 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:17 AM   3682352   4290204   3357560     41.85     70428    739524  15044416    123.14   3773780    222052       764
+
+07:07:12 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:17 AM   4194300         0      0.00         0      0.00
+
+07:07:17 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:22 AM     all      0.96      0.00      0.56      0.05      0.00     98.43
+
+07:07:17 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:22 AM   3682100   4289972   3357832     41.85     70436    739528  15036224    123.07   3773776    222072       800
+
+07:07:17 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:22 AM   4194300         0      0.00         0      0.00
+
+07:07:22 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:27 AM     all      2.28      0.00      0.96      0.10      0.00     96.65
+
+07:07:22 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:27 AM   3681852   4289904   3357816     41.85     70444    739528  15358740    125.71   3775708    222080       320
+
+07:07:22 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:27 AM   4194300         0      0.00         0      0.00
+
+07:07:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:32 AM     all      2.94      0.00      1.42      0.10      0.00     95.55
+
+07:07:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:32 AM   3696708   4304600   3343076     41.67     70452    739532  15028040    123.01   3773064    222092       340
+
+07:07:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:32 AM   4194300         0      0.00         0      0.00
+
+07:07:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:37 AM     all      2.49      0.00      1.32      0.00      0.00     96.19
+
+07:07:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:37 AM   3691032   4298956   3348696     41.74     70460    739536  15028040    123.01   3773920    222104       416
+
+07:07:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:37 AM   4194300         0      0.00         0      0.00
+
+07:07:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:42 AM     all      1.12      0.00      0.46      0.05      0.00     98.38
+
+07:07:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:42 AM   3690780   4298704   3349080     41.74     70468    739536  15028040    123.01   3773972    222112       440
+
+07:07:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:42 AM   4194300         0      0.00         0      0.00
+
+07:07:42 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:47 AM     all      1.47      0.00      0.46      0.05      0.00     98.03
+
+07:07:42 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:47 AM   3690528   4298464   3349320     41.75     70476    739540  15028040    123.01   3774004    222124       496
+
+07:07:42 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:47 AM   4194300         0      0.00         0      0.00
+
+07:07:47 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:52 AM     all      1.12      0.00      0.35      0.00      0.00     98.53
+
+07:07:47 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:52 AM   3690276   4298220   3349568     41.75     70484    739540  15028148    123.01   3774012    222132       468
+
+07:07:47 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:52 AM   4194300         0      0.00         0      0.00
+
+07:07:52 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:57 AM     all      1.88      0.00      0.66      0.10      0.00     97.36
+
+07:07:52 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:57 AM   3696760   4304712   3343008     41.67     70492    739540  15023128    122.97   3770020    222144       672
+
+07:07:52 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:57 AM   4194300         0      0.00         0      0.00
+
+07:07:57 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:02 AM     all      1.32      0.00      0.46      0.10      0.00     98.13
+
+07:07:57 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:02 AM   3696508   4304472   3343252     41.67     70500    739540  15023128    122.97   3769968    222156       316
+
+07:07:57 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:02 AM   4194300         0      0.00         0      0.00
+
+07:08:02 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:07 AM     all      2.34      0.00      1.32      0.00      0.00     96.35
+
+07:08:02 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:07 AM   3695064   4303028   3344696     41.69     70508    739540  15023128    122.97   3770632    222164       400
+
+07:08:02 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:07 AM   4194300         0      0.00         0      0.00
+
+07:08:07 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:12 AM     all      1.06      0.00      0.51      0.05      0.00     98.38
+
+07:08:07 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:12 AM   3694336   4302316   3345484     41.70     70524    739540  15023128    122.97   3770664    222180       420
+
+07:08:07 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:12 AM   4194300         0      0.00         0      0.00
+
+07:08:12 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:17 AM     all      1.17      0.00      0.41      0.10      0.00     98.33
+
+07:08:12 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:17 AM   3694084   4302064   3345728     41.70     70524    739548  15023128    122.97   3770648    222180       484
+
+07:08:12 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:17 AM   4194300         0      0.00         0      0.00
+
+07:08:17 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:22 AM     all      1.32      0.00      0.41      0.10      0.00     98.18
+
+07:08:17 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:22 AM   3693832   4301828   3345968     41.71     70532    739548  15023128    122.97   3770756    222196       532
+
+07:08:17 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:22 AM   4194300         0      0.00         0      0.00
+
+07:08:22 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:27 AM     all      1.88      0.00      0.56      0.00      0.00     97.56
+
+07:08:22 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:27 AM   3693580   4301588   3346160     41.71     70540    739556  15023132    122.97   3770204    222208       552
+
+07:08:22 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:27 AM   4194300         0      0.00         0      0.00
+
+07:08:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:32 AM     all      3.29      0.00      1.72      0.05      0.00     94.93
+
+07:08:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:32 AM   3697220   4305240   3342512     41.66     70548    739556  15023136    122.97   3770140    222220       516
+
+07:08:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:32 AM   4194300         0      0.00         0      0.00
+
+07:08:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:37 AM     all      2.44      0.00      1.52      0.05      0.00     95.99
+
+07:08:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:37 AM   3685324   4293344   3354404     41.81     70556    739556  15023136    122.97   3771192    222228       200
+
+07:08:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:37 AM   4194300         0      0.00         0      0.00
+
+07:08:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:42 AM     all      1.27      0.00      0.41      0.05      0.00     98.28
+
+07:08:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:42 AM   3685324   4293352   3354464     41.81     70564    739556  15023136    122.97   3771208    222236       348
+
+07:08:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:42 AM   4194300         0      0.00         0      0.00
+
+07:08:42 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:47 AM     all      1.11      0.00      0.51      0.05      0.00     98.33
+
+07:08:42 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:47 AM   3685324   4293368   3354448     41.81     70572    739564  15023136    122.97   3771148    222252       400
+
+07:08:42 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:47 AM   4194300         0      0.00         0      0.00
+
+07:08:47 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:52 AM     all      1.47      0.00      0.35      0.10      0.00     98.08
+
+07:08:47 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:52 AM   3685324   4293376   3354436     41.81     70580    739568  15023140    122.97   3771196    222260       452
+
+07:08:47 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:52 AM   4194300         0      0.00         0      0.00
+
+07:08:52 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:57 AM     all      1.57      0.00      0.56      0.10      0.00     97.77
+
+07:08:52 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:57 AM   3684848   4292920   3354840     41.82     70596    739568  15023144    122.97   3770392    222280       500
+
+07:08:52 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:57 AM   4194300         0      0.00         0      0.00
+
+07:08:57 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:02 AM     all      4.26      0.00      1.52      0.05      0.00     94.17
+
+07:08:57 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:02 AM   3659324   4267540   3380120     42.13     70604    739712  15027904    123.01   3773292    222296       820
+
+07:08:57 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:02 AM   4194300         0      0.00         0      0.00
+
+07:09:02 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:07 AM     all      3.35      0.00      1.57      0.00      0.00     95.08
+
+07:09:02 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:07 AM   3668004   4276252   3371220     42.02     70616    739720  15085424    123.48   3774368    222316       404
+
+07:09:02 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:07 AM   4194300         0      0.00         0      0.00
+
+07:09:07 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:12 AM     all      2.23      0.00      0.56      0.05      0.00     97.16
+
+07:09:07 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:12 AM   3670072   4278324   3369212     42.00     70624    739720  15085440    123.48   3774484    222320       496
+
+07:09:07 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:12 AM   4194300         0      0.00         0      0.00
+
+07:09:12 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:17 AM     all      2.99      0.00      1.01      0.10      0.00     95.89
+
+07:09:12 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:17 AM   3694040   4302528   3344980     41.69     70652    739928  15085440    123.48   3774636    222556       576
+
+07:09:12 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:17 AM   4194300         0      0.00         0      0.00
+
+07:09:17 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:22 AM     all     10.96      0.00      6.24      0.71      0.00     82.08
+
+07:09:17 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:22 AM   3447640   4056732   3589548     44.74     70688    740476  16359744    133.91   3993796    223080      1512
+
+07:09:17 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:22 AM   4194300         0      0.00         0      0.00
+
+07:09:22 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:27 AM     all     24.11      0.00      6.49      3.17      0.00     66.24
+
+07:09:22 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:27 AM   3313528   3922828   3723044     46.41     70840    740532  16988196    139.05   4117860    223288      1536
+
+07:09:22 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:27 AM   4194300         0      0.00         0      0.00
+
+07:09:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:32 AM     all     18.07      0.00      2.69      1.07      0.00     78.17
+
+07:09:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:32 AM   3292276   3901732   3743856     46.67     71056    740536  16988204    139.05   4134936    223444      1348
+
+07:09:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:32 AM   4194300         0      0.00         0      0.00
+
+07:09:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:37 AM     all     20.73      0.00      3.29      2.48      0.00     73.49
+
+07:09:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:37 AM   3174996   3784852   3860520     48.12     71344    740548  16988204    139.05   4250556    223808      1300
+
+07:09:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:37 AM   4194300         0      0.00         0      0.00
+
+07:09:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:42 AM     all      1.42      0.00      0.41      0.10      0.00     98.07
+
+07:09:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:42 AM   3175288   3785152   3860220     48.12     71352    740548  16988204    139.05   4250564    223816       760
+
+07:09:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:42 AM   4194300         0      0.00         0      0.00
+
+07:09:42 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:47 AM     all      1.37      0.00      0.46      0.05      0.00     98.12
+
+07:09:42 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:47 AM   3175288   3785168   3860308     48.12     71360    740556  16857136    137.98   4250432    223832       868
+
+07:09:42 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:47 AM   4194300         0      0.00         0      0.00
+
+07:09:47 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:52 AM     all      1.57      0.00      0.46      0.10      0.00     97.87
+
+07:09:47 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:52 AM   3175540   3785428   3860180     48.11     71368    740556  16758832    137.17   4250300    223840       484
+
+07:09:47 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:52 AM   4194300         0      0.00         0      0.00
+
+07:09:52 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:57 AM     all      2.08      0.00      0.66      0.05      0.00     97.21
+
+07:09:52 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:57 AM   3176296   3786192   3859432     48.11     71388    740556  16676912    136.50   4249396    223848       524
+
+07:09:52 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:57 AM   4194300         0      0.00         0      0.00
+
+07:09:57 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:02 AM     all      1.98      0.00      0.71      0.10      0.00     97.21
+
+07:09:57 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:02 AM   3191660   3801592   3843956     47.91     71396    740564  16672156    136.47   4246336    223884       688
+
+07:09:57 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:02 AM   4194300         0      0.00         0      0.00
+
+07:10:02 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:07 AM     all      2.95      0.00      1.78      0.10      0.00     95.17
+
+07:10:02 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:07 AM   3184632   3794692   3850968     48.00     71404    740688  16672156    136.47   4247416    223888       736
+
+07:10:02 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:07 AM   4194300         0      0.00         0      0.00
+
+07:10:07 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:12 AM     all      1.42      0.00      0.56      0.10      0.00     97.92
+
+07:10:07 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:12 AM   3184632   3794708   3851004     48.00     71412    740696  16672164    136.47   4247472    223904       328
+
+07:10:07 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:12 AM   4194300         0      0.00         0      0.00
+
+07:10:12 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:17 AM     all      1.32      0.00      0.51      0.05      0.00     98.12
+
+07:10:12 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:17 AM   3184632   3794716   3851052     48.00     71420    740700  16639396    136.20   4247408    223912       424
+
+07:10:12 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:17 AM   4194300         0      0.00         0      0.00
+
+07:10:17 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:22 AM     all      1.42      0.00      0.36      0.05      0.00     98.17
+
+07:10:17 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:22 AM   3184632   3794724   3851040     48.00     71428    740704  16639396    136.20   4247372    223920       268
+
+07:10:17 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:22 AM   4194300         0      0.00         0      0.00
+
+07:10:22 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:27 AM     all      1.83      0.00      0.61      0.10      0.00     97.46
+
+07:10:22 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:27 AM   3184184   3794292   3851544     48.01     71436    740704  16565672    135.59   4246560    223936       388
+
+07:10:22 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:27 AM   4194300         0      0.00         0      0.00
+
+07:10:27 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:32 AM     all      4.11      0.00      2.13      0.05      0.00     93.71
+
+07:10:27 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:32 AM   3187748   3797868   3847876     47.96     71444    740708  16565672    135.59   4246472    223948       428
+
+07:10:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:32 AM   4194300         0      0.00         0      0.00
+
+07:10:32 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:37 AM     all      2.39      0.00      1.42      0.05      0.00     96.14
+
+07:10:32 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:37 AM   3187824   3797948   3847844     47.96     71452    740716  16557480    135.53   4247500    223960       460
+
+07:10:32 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:37 AM   4194300         0      0.00         0      0.00
+
+07:10:37 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:42 AM     all      2.34      0.00      0.91      0.10      0.00     96.65
+
+07:10:37 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:42 AM   3175228   3785360   3860492     48.12     71460    740720  16576016    135.68   4263056    223968       448
+
+07:10:37 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:42 AM   4194300         0      0.00         0      0.00
+
+07:07:56 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:01 AM     all      1.42      0.00      0.51      0.05      0.00     98.02
+
+07:07:56 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:01 AM   3696508   4304472   3343252     41.67     70500    739540  15023128    122.97   3769940    222156       156
+
+07:07:56 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:01 AM   4194300         0      0.00         0      0.00
+
+07:08:01 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:06 AM     all      1.62      0.00      0.81      0.05      0.00     97.52
+
+07:08:01 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:06 AM   3688008   4295972   3351768     41.78     70508    739540  15023128    122.97   3770380    222164       396
+
+07:08:01 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:06 AM   4194300         0      0.00         0      0.00
+
+07:08:06 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:11 AM     all      1.87      0.00      0.91      0.05      0.00     97.16
+
+07:08:06 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:11 AM   3694588   4302564   3345156     41.70     70516    739544  15023128    122.97   3770592    222176       388
+
+07:08:06 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:11 AM   4194300         0      0.00         0      0.00
+
+07:08:11 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:16 AM     all      1.01      0.00      0.56      0.05      0.00     98.38
+
+07:08:11 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:16 AM   3694084   4302064   3345728     41.70     70524    739548  15023128    122.97   3770652    222180       500
+
+07:08:11 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:16 AM   4194300         0      0.00         0      0.00
+
+07:08:16 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:21 AM     all      1.42      0.00      0.46      0.15      0.00     97.97
+
+07:08:16 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:21 AM   3694084   4302080   3345716     41.70     70532    739548  15023128    122.97   3770736    222196       512
+
+07:08:16 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:21 AM   4194300         0      0.00         0      0.00
+
+07:08:21 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:26 AM     all      1.57      0.00      0.46      0.00      0.00     97.97
+
+07:08:21 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:26 AM   3693832   4301840   3345912     41.70     70540    739552  15023132    122.97   3770148    222208       520
+
+07:08:21 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:26 AM   4194300         0      0.00         0      0.00
+
+07:08:26 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:31 AM     all      3.56      0.00      1.78      0.05      0.00     94.61
+
+07:08:26 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:31 AM   3697220   4305240   3342472     41.66     70548    739556  15023136    122.97   3770096    222220       492
+
+07:08:26 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:31 AM   4194300         0      0.00         0      0.00
+
+07:08:31 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:36 AM     all      1.67      0.00      1.01      0.05      0.00     97.26
+
+07:08:31 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:36 AM   3690100   4298112   3349664     41.75     70556    739556  15023136    122.97   3770704    222228       212
+
+07:08:31 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:36 AM   4194300         0      0.00         0      0.00
+
+07:08:36 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:41 AM     all      1.93      0.00      0.91      0.05      0.00     97.11
+
+07:08:36 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:41 AM   3685324   4293352   3354396     41.81     70564    739556  15023136    122.97   3771200    222236       320
+
+07:08:36 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:41 AM   4194300         0      0.00         0      0.00
+
+07:08:41 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:46 AM     all      1.32      0.00      0.46      0.05      0.00     98.18
+
+07:08:41 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:46 AM   3685324   4293360   3354452     41.81     70572    739560  15023136    122.97   3771152    222244       392
+
+07:08:41 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:46 AM   4194300         0      0.00         0      0.00
+
+07:08:46 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:51 AM     all      1.42      0.00      0.46      0.10      0.00     98.03
+
+07:08:46 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:51 AM   3685324   4293376   3354440     41.81     70580    739564  15023140    122.97   3771196    222260       412
+
+07:08:46 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:51 AM   4194300         0      0.00         0      0.00
+
+07:08:51 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:56 AM     all      1.42      0.00      0.51      0.05      0.00     98.02
+
+07:08:51 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:56 AM   3685072   4293144   3354620     41.81     70596    739568  15023144    122.97   3770384    222280       512
+
+07:08:51 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:56 AM   4194300         0      0.00         0      0.00
+
+07:08:56 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:01 AM     all      4.51      0.00      1.57      0.05      0.00     93.87
+
+07:08:56 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:01 AM   3659324   4267540   3380120     42.13     70604    739712  15027904    123.01   3773304    222296       816
+
+07:08:56 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:01 AM   4194300         0      0.00         0      0.00
+
+07:09:01 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:06 AM     all      2.18      0.00      0.81      0.05      0.00     96.96
+
+07:09:01 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:06 AM   3668160   4276416   3371212     42.02     70616    739716  15077208    123.41   3773928    222312       920
+
+07:09:01 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:06 AM   4194300         0      0.00         0      0.00
+
+07:09:06 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:11 AM     all      3.20      0.00      1.22      0.05      0.00     95.53
+
+07:09:06 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:11 AM   3669820   4278068   3369408     42.00     70624    739716  15085440    123.48   3774500    222316       444
+
+07:09:06 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:11 AM   4194300         0      0.00         0      0.00
+
+07:09:11 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:16 AM     all      2.79      0.00      1.07      0.10      0.00     96.04
+
+07:09:11 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:16 AM   3693876   4302360   3345096     41.69     70652    739920  15085456    123.48   3774692    222552       520
+
+07:09:11 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:16 AM   4194300         0      0.00         0      0.00
+
+07:09:16 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:21 AM     all      6.85      0.00      3.75      0.20      0.00     89.19
+
+07:09:16 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:21 AM   3639228   4248320   3397960     42.35     70688    740476  16359808    133.91   3813552    223080      1512
+
+07:09:16 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:21 AM   4194300         0      0.00         0      0.00
+
+07:09:21 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:26 AM     all     22.68      0.00      8.27      2.55      0.00     66.50
+
+07:09:21 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:26 AM   3387196   3996392   3649916     45.49     70768    740516  16430504    134.49   4051952    223184      1532
+
+07:09:21 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:26 AM   4194300         0      0.00         0      0.00
+
+07:09:26 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:31 AM     all     20.24      0.00      3.04      1.42      0.00     75.29
+
+07:09:26 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:31 AM   3290528   3899836   3745816     46.69     70840    740540  16988204    139.05   4132304    223296      1264
+
+07:09:26 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:31 AM   4194300         0      0.00         0      0.00
+
+07:09:31 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:36 AM     all     23.12      0.00      3.09      3.25      0.00     70.54
+
+07:09:31 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:36 AM   3179216   3789048   3856392     48.07     71344    740548  16988204    139.05   4250104    223808      1280
+
+07:09:31 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:36 AM   4194300         0      0.00         0      0.00
+
+07:09:36 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:41 AM     all      2.75      0.00      0.92      0.10      0.00     96.24
+
+07:09:36 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:41 AM   3175260   3785124   3860248     48.12     71352    740548  16988204    139.05   4250608    223816       708
+
+07:09:36 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:41 AM   4194300         0      0.00         0      0.00
+
+07:09:41 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:46 AM     all      1.22      0.00      0.56      0.00      0.00     98.22
+
+07:09:41 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:46 AM   3175288   3785168   3860276     48.12     71360    740556  16873520    138.11   4250476    223832       868
+
+07:09:41 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:46 AM   4194300         0      0.00         0      0.00
+
+07:09:46 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:51 AM     all      1.62      0.00      0.51      0.15      0.00     97.72
+
+07:09:46 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:51 AM   3175792   3785680   3859928     48.11     71368    740556  16758832    137.17   4250300    223840       896
+
+07:09:46 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:51 AM   4194300         0      0.00         0      0.00
+
+07:09:51 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:56 AM     all      1.88      0.00      0.56      0.05      0.00     97.51
+
+07:09:51 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:56 AM   3176296   3786184   3859440     48.11     71380    740556  16685104    136.57   4249408    223840       520
+
+07:09:51 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:56 AM   4194300         0      0.00         0      0.00
+
+07:09:56 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:01 AM     all      2.23      0.00      0.76      0.10      0.00     96.91
+
+07:09:56 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:01 AM   3191660   3801580   3844036     47.91     71388    740564  16672156    136.47   4246312    223872       816
+
+07:09:56 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:01 AM   4194300         0      0.00         0      0.00
+
+07:10:01 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:06 AM     all      2.24      0.00      1.27      0.10      0.00     96.39
+
+07:10:01 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:06 AM   3185096   3795144   3850476     47.99     71396    740692  16672156    136.47   4246856    223884       724
+
+07:10:01 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:06 AM   4194300         0      0.00         0      0.00
+
+07:10:06 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:11 AM     all      2.19      0.00      0.92      0.10      0.00     96.79
+
+07:10:06 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:11 AM   3184632   3794708   3850932     48.00     71412    740696  16672164    136.47   4247412    223904       332
+
+07:10:06 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:11 AM   4194300         0      0.00         0      0.00
+
+07:10:11 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:16 AM     all      1.17      0.00      0.51      0.05      0.00     98.27
+
+07:10:11 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:16 AM   3184632   3794716   3851060     48.00     71420    740696  16639396    136.20   4247356    223912       392
+
+07:10:11 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:16 AM   4194300         0      0.00         0      0.00
+
+07:10:16 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:21 AM     all      1.57      0.00      0.46      0.05      0.00     97.92
+
+07:10:16 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:21 AM   3184632   3794724   3851048     48.00     71428    740696  16639396    136.20   4247424    223920       264
+
+07:10:16 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:21 AM   4194300         0      0.00         0      0.00
+
+07:10:21 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:26 AM     all      1.52      0.00      0.56      0.10      0.00     97.82
+
+07:10:21 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:26 AM   3184408   3794508   3851348     48.00     71436    740704  16565672    135.59   4246568    223928       388
+
+07:10:21 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:26 AM   4194300         0      0.00         0      0.00
+
+07:10:26 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:31 AM     all      4.22      0.00      2.08      0.00      0.00     93.70
+
+07:10:26 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:31 AM   3187748   3797860   3847904     47.96     71444    740700  16565672    135.59   4246472    223940       412
+
+07:10:26 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:31 AM   4194300         0      0.00         0      0.00
+
+07:10:31 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:36 AM     all      1.88      0.00      0.91      0.10      0.00     97.11
+
+07:10:31 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:36 AM   3192792   3802900   3842924     47.90     71452    740712  16557480    135.53   4246940    223952       460
+
+07:10:31 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:36 AM   4194300         0      0.00         0      0.00
+
+07:10:36 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:41 AM     all      2.08      0.00      1.12      0.05      0.00     96.75
+
+07:10:36 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:41 AM   3187824   3797948   3847912     47.96     71460    740712  16557480    135.53   4247376    223960       444
+
+07:10:36 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:41 AM   4194300         0      0.00         0      0.00
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+07:04:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:28 AM     all      6.64      0.00      2.31      0.15      0.00     90.90
+
+07:04:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:28 AM   5245388   5846920   1806752     22.52     68024    736144   9615340     78.70   2196956    216752      1160
+
+07:04:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:28 AM   4194300         0      0.00         0      0.00
+
+07:04:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:33 AM     all      2.47      0.00      1.01      0.05      0.00     96.47
+
+07:04:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:33 AM   5271628   5873208   1780288     22.19     68044    736156   9656452     79.04   2197136    216788       876
+
+07:04:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:33 AM   4194300         0      0.00         0      0.00
+
+07:04:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:38 AM     all      2.93      0.00      1.11      0.00      0.00     95.96
+
+07:04:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:38 AM   5284864   5886456   1766932     22.02     68052    736164   9665952     79.12   2198684    216804       940
+
+07:04:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:38 AM   4194300         0      0.00         0      0.00
+
+07:04:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:43 AM     all      2.12      0.00      0.50      0.10      0.00     97.28
+
+07:04:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:43 AM   5284768   5886372   1767020     22.02     68060    736168   9666116     79.12   2199008    216816       816
+
+07:04:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:43 AM   4194300         0      0.00         0      0.00
+
+07:04:43 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:48 AM     all      5.43      0.00      2.03      0.00      0.00     92.55
+
+07:04:43 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:48 AM   5279792   5898980   1753736     21.86     68092    753504   9696604     79.37   2205416    234160     17752
+
+07:04:43 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:48 AM   4194300         0      0.00         0      0.00
+
+07:04:48 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:53 AM     all     18.24      0.00     10.75      0.82      0.00     70.20
+
+07:04:48 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:53 AM   4871964   5618744   2031036     25.32     68116    879300  11954884     97.85   2465236    359932    143564
+
+07:04:48 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:53 AM   4194300         0      0.00         0      0.00
+
+07:04:53 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:04:58 AM     all     19.43      0.00      8.23      5.40      0.00     66.94
+
+07:04:53 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:04:58 AM   4208408   5532432   2107612     26.27     68160   1448580  12049752     98.63   2518584    929228    327224
+
+07:04:53 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:04:58 AM   4194300         0      0.00         0      0.00
+
+07:04:58 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:03 AM     all     26.11      0.00      8.50     15.82      0.00     49.56
+
+07:04:58 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:03 AM   3435300   5230124   2401016     29.93     68452   1912500  12845088    105.14   2807896   1393476       320
+
+07:04:58 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:03 AM   4194300         0      0.00         0      0.00
+
+07:05:03 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:08 AM     all     32.46      0.00     12.99     14.91      0.00     39.64
+
+07:05:03 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:08 AM   4616756   5221172   2429072     30.28     68728    737904  12668076    103.69   2829712    219136       620
+
+07:05:03 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:08 AM   4194300         0      0.00         0      0.00
+
+07:05:08 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:13 AM     all     15.59      0.00      8.30      0.96      0.00     75.15
+
+07:05:08 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:13 AM   4449380   5055196   2592468     32.31     68840    739088  15145400    123.97   2994460    220324      1604
+
+07:05:08 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:13 AM   4194300         0      0.00         0      0.00
+
+07:05:13 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:18 AM     all     43.44      0.00     16.43      3.76      0.00     36.37
+
+07:05:13 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:18 AM   4089136   4695188   2952140     36.80     69052    739096  15858628    129.81   3359404    220536      1380
+
+07:05:13 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:18 AM   4194300         0      0.00         0      0.00
+
+07:05:18 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:23 AM     all     39.52      0.00      2.94      2.59      0.00     54.95
+
+07:05:18 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:23 AM   3888832   4495180   3151672     39.28     69196    739260  16228860    132.84   3550164    220712      1296
+
+07:05:18 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:23 AM   4194300         0      0.00         0      0.00
+
+07:05:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:28 AM     all     42.34      0.00      6.24      4.67      0.00     46.75
+
+07:05:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:28 AM   3664500   4271832   3374696     42.06     70172    739296  16233948    132.88   3773816    221688      1360
+
+07:05:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:28 AM   4194300         0      0.00         0      0.00
+
+07:05:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:33 AM     all      8.68      0.00      1.17      0.20      0.00     89.95
+
+07:05:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:33 AM   3682520   4289908   3356736     41.84     70188    739292  16097960    131.77   3770516    221748      1552
+
+07:05:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:33 AM   4194300         0      0.00         0      0.00
+
+07:05:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:38 AM     all      2.29      0.00      1.22      0.15      0.00     96.34
+
+07:05:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:38 AM   3683424   4290852   3355864     41.83     70236    739300  15991464    130.89   3771288    221788      1612
+
+07:05:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:38 AM   4194300         0      0.00         0      0.00
+
+07:05:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:43 AM     all      1.32      0.00      0.61      0.10      0.00     97.98
+
+07:05:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:43 AM   3683676   4291124   3355792     41.83     70252    739300  15639208    128.01   3770848    221808      1640
+
+07:05:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:43 AM   4194300         0      0.00         0      0.00
+
+07:05:43 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:48 AM     all      1.27      0.00      0.46      0.05      0.00     98.22
+
+07:05:43 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:48 AM   3683424   4290888   3356108     41.83     70264    739304  15540904    127.21   3770632    221824       344
+
+07:05:43 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:48 AM   4194300         0      0.00         0      0.00
+
+07:05:48 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:53 AM     all      1.37      0.00      0.61      0.15      0.00     97.88
+
+07:05:48 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:53 AM   3683676   4291160   3355816     41.83     70272    739304  15409832    126.13   3770484    221844       380
+
+07:05:48 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:53 AM   4194300         0      0.00         0      0.00
+
+07:05:53 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:05:58 AM     all      2.08      0.00      0.81      0.10      0.00     97.00
+
+07:05:53 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:05:58 AM   3683676   4291168   3355744     41.83     70280    739312  15393448    126.00   3769704    221852       492
+
+07:05:53 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:05:58 AM   4194300         0      0.00         0      0.00
+
+07:05:58 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:03 AM     all      1.47      0.00      0.66      0.10      0.00     97.77
+
+07:05:58 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:03 AM   3695212   4302704   3344292     41.68     70288    739312  15377064    125.86   3769816    221868       452
+
+07:05:58 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:03 AM   4194300         0      0.00         0      0.00
+
+07:06:03 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:08 AM     all      2.54      0.00      1.83      0.10      0.00     95.53
+
+07:06:03 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:08 AM   3676280   4283816   3363224     41.92     70296    739344  15319720    125.40   3770464    221880       508
+
+07:06:03 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:08 AM   4194300         0      0.00         0      0.00
+
+07:06:08 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:13 AM     all      1.12      0.00      0.41      0.10      0.00     98.38
+
+07:06:08 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:13 AM   3676704   4284256   3362884     41.92     70304    739348  15237800    124.72   3770452    221896       508
+
+07:06:08 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:13 AM   4194300         0      0.00         0      0.00
+
+07:06:13 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:18 AM     all      1.42      0.00      0.56      0.05      0.00     97.98
+
+07:06:13 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:18 AM   3679928   4287488   3359760     41.88     70312    739348  15164072    124.12   3770232    221904       236
+
+07:06:13 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:18 AM   4194300         0      0.00         0      0.00
+
+07:06:18 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:23 AM     all      1.27      0.00      0.51      0.05      0.00     98.18
+
+07:06:18 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:23 AM   3679680   4287256   3360196     41.88     70324    739352  15106728    123.65   3770256    221920       372
+
+07:06:18 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:23 AM   4194300         0      0.00         0      0.00
+
+07:06:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:28 AM     all      3.65      0.00      1.88      0.05      0.00     94.42
+
+07:06:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:28 AM   3685568   4293156   3354328     41.81     70332    739360  15069896    123.35   3769528    221932       300
+
+07:06:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:28 AM   4194300         0      0.00         0      0.00
+
+07:06:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:33 AM     all      1.42      0.00      0.56      0.15      0.00     97.87
+
+07:06:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:33 AM   3687552   4295160   3352352     41.79     70356    739348  15069900    123.35   3769680    221952       224
+
+07:06:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:33 AM   4194300         0      0.00         0      0.00
+
+07:06:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:38 AM     all      2.38      0.00      1.17      0.05      0.00     96.40
+
+07:06:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:38 AM   3690808   4298420   3349192     41.75     70356    739364  15125196    123.80   3770488    221964       260
+
+07:06:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:38 AM   4194300         0      0.00         0      0.00
+
+07:06:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:43 AM     all      1.11      0.00      0.51      0.05      0.00     98.33
+
+07:06:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:43 AM   3690560   4298176   3349472     41.75     70364    739368  15108812    123.67   3770456    221976       284
+
+07:06:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:43 AM   4194300         0      0.00         0      0.00
+
+07:06:43 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:48 AM     all      1.32      0.00      0.36      0.05      0.00     98.27
+
+07:06:43 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:48 AM   3690560   4298184   3349692     41.75     70372    739368  15084236    123.47   3770516    221984       332
+
+07:06:43 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:48 AM   4194300         0      0.00         0      0.00
+
+07:06:48 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:53 AM     all      1.22      0.00      0.46      0.05      0.00     98.28
+
+07:06:48 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:53 AM   3690560   4298200   3349676     41.75     70384    739372  15088332    123.50   3770352    222000        88
+
+07:06:48 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:53 AM   4194300         0      0.00         0      0.00
+
+07:06:53 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:06:58 AM     all      4.35      0.00      1.77      0.05      0.00     93.83
+
+07:06:53 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:06:58 AM   3665600   4273376   3374344     42.06     70392    739516  15085248    123.48   3772880    222008       684
+
+07:06:53 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:06:58 AM   4194300         0      0.00         0      0.00
+
+07:06:58 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:03 AM     all      1.98      0.00      0.56      0.05      0.00     97.42
+
+07:06:58 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:03 AM   3678724   4286520   3361216     41.90     70404    739516  15068936    123.34   3773064    222028       736
+
+07:06:58 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:03 AM   4194300         0      0.00         0      0.00
+
+07:07:03 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:08 AM     all      2.48      0.00      1.16      0.00      0.00     96.35
+
+07:07:03 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:08 AM   3682352   4290188   3357488     41.85     70412    739516  15060768    123.28   3773760    222036       796
+
+07:07:03 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:08 AM   4194300         0      0.00         0      0.00
+
+07:07:08 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:13 AM     all      1.47      0.00      0.51      0.15      0.00     97.87
+
+07:07:08 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:13 AM   3682352   4290204   3357572     41.85     70420    739524  15044384    123.14   3773704    222052       828
+
+07:07:08 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:13 AM   4194300         0      0.00         0      0.00
+
+07:07:13 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:18 AM     all      1.57      0.00      0.41      0.00      0.00     98.02
+
+07:07:13 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:18 AM   3682352   4290212   3357560     41.85     70428    739524  15044416    123.14   3773840    222060       764
+
+07:07:13 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:18 AM   4194300         0      0.00         0      0.00
+
+07:07:18 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:23 AM     all      1.17      0.00      0.56      0.10      0.00     98.18
+
+07:07:18 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:23 AM   3682100   4289972   3357828     41.85     70436    739528  15028032    123.01   3773892    222072       804
+
+07:07:18 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:23 AM   4194300         0      0.00         0      0.00
+
+07:07:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:28 AM     all      3.39      0.00      1.87      0.05      0.00     94.69
+
+07:07:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:28 AM   3696960   4304840   3342832     41.67     70444    739528  15028040    123.01   3773224    222080       424
+
+07:07:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:28 AM   4194300         0      0.00         0      0.00
+
+07:07:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:33 AM     all      1.87      0.00      0.61      0.10      0.00     97.42
+
+07:07:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:33 AM   3688416   4296308   3351368     41.77     70452    739532  15028040    123.01   3773236    222092       340
+
+07:07:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:33 AM   4194300         0      0.00         0      0.00
+
+07:07:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:38 AM     all      2.33      0.00      1.22      0.00      0.00     96.45
+
+07:07:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:38 AM   3691032   4298956   3348696     41.74     70460    739536  15028040    123.01   3773972    222104       428
+
+07:07:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:38 AM   4194300         0      0.00         0      0.00
+
+07:07:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:43 AM     all      1.17      0.00      0.51      0.10      0.00     98.23
+
+07:07:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:43 AM   3690780   4298704   3349080     41.74     70468    739536  15028040    123.01   3773916    222112       476
+
+07:07:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:43 AM   4194300         0      0.00         0      0.00
+
+07:07:43 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:48 AM     all      1.37      0.00      0.41      0.00      0.00     98.23
+
+07:07:43 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:48 AM   3690528   4298464   3349320     41.75     70476    739540  15028040    123.01   3774008    222124       440
+
+07:07:43 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:48 AM   4194300         0      0.00         0      0.00
+
+07:07:48 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:53 AM     all      1.17      0.00      0.35      0.10      0.00     98.38
+
+07:07:48 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:53 AM   3690276   4298220   3349560     41.75     70492    739540  15028040    123.01   3774008    222132       492
+
+07:07:48 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:53 AM   4194300         0      0.00         0      0.00
+
+07:07:53 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:07:58 AM     all      1.83      0.00      0.61      0.05      0.00     97.51
+
+07:07:53 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:07:58 AM   3696760   4304724   3343000     41.67     70500    739540  15023128    122.97   3770076    222156       736
+
+07:07:53 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:07:58 AM   4194300         0      0.00         0      0.00
+
+07:07:58 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:03 AM     all      1.42      0.00      0.66      0.05      0.00     97.87
+
+07:07:58 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:03 AM   3692252   4300216   3347508     41.72     70508    739532  15023128    122.97   3770068    222156       264
+
+07:07:58 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:03 AM   4194300         0      0.00         0      0.00
+
+07:08:03 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:08 AM     all      2.18      0.00      1.22      0.05      0.00     96.55
+
+07:08:03 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:08 AM   3694588   4302552   3345160     41.70     70516    739540  15023128    122.97   3770588    222164       448
+
+07:08:03 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:08 AM   4194300         0      0.00         0      0.00
+
+07:08:08 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:13 AM     all      1.12      0.00      0.51      0.00      0.00     98.38
+
+07:08:08 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:13 AM   3694336   4302316   3345476     41.70     70524    739548  15023128    122.97   3770648    222180       464
+
+07:08:08 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:13 AM   4194300         0      0.00         0      0.00
+
+07:08:13 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:18 AM     all      1.32      0.00      0.35      0.15      0.00     98.18
+
+07:08:13 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:18 AM   3694084   4302080   3345720     41.70     70532    739548  15023128    122.97   3770660    222196       508
+
+07:08:13 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:18 AM   4194300         0      0.00         0      0.00
+
+07:08:18 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:23 AM     all      1.17      0.00      0.41      0.05      0.00     98.38
+
+07:08:18 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:23 AM   3693832   4301828   3345960     41.71     70540    739548  15023128    122.97   3770684    222196       488
+
+07:08:18 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:23 AM   4194300         0      0.00         0      0.00
+
+07:08:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:28 AM     all      2.64      0.00      1.07      0.00      0.00     96.29
+
+07:08:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:28 AM   3701188   4309208   3338392     41.61     70548    739556  15028276    123.01   3773580    222220       592
+
+07:08:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:28 AM   4194300         0      0.00         0      0.00
+
+07:08:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:33 AM     all      2.58      0.00      1.32      0.10      0.00     96.00
+
+07:08:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:33 AM   3692712   4300732   3347024     41.72     70556    739548  15023136    122.97   3770404    222220       516
+
+07:08:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:33 AM   4194300         0      0.00         0      0.00
+
+07:08:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:38 AM     all      2.39      0.00      1.37      0.05      0.00     96.19
+
+07:08:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:38 AM   3685324   4293344   3354404     41.81     70564    739548  15023136    122.97   3771148    222228       308
+
+07:08:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:38 AM   4194300         0      0.00         0      0.00
+
+07:08:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:43 AM     all      1.27      0.00      0.51      0.05      0.00     98.18
+
+07:08:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:43 AM   3685324   4293352   3354456     41.81     70572    739556  15023136    122.97   3771204    222236       340
+
+07:08:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:43 AM   4194300         0      0.00         0      0.00
+
+07:08:43 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:48 AM     all      1.37      0.00      0.36      0.00      0.00     98.27
+
+07:08:43 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:48 AM   3685324   4293368   3354480     41.81     70580    739556  15023140    122.97   3771204    222252       428
+
+07:08:43 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:48 AM   4194300         0      0.00         0      0.00
+
+07:08:48 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:53 AM     all      1.21      0.00      0.51      0.10      0.00     98.18
+
+07:08:48 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:53 AM   3685324   4293380   3354436     41.81     70588    739560  15023140    122.97   3771232    222264       456
+
+07:08:48 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:53 AM   4194300         0      0.00         0      0.00
+
+07:08:53 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:08:58 AM     all      1.57      0.00      0.56      0.10      0.00     97.77
+
+07:08:53 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:08:58 AM   3684848   4292920   3354840     41.82     70596    739568  15023144    122.97   3770328    222280       436
+
+07:08:53 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:08:58 AM   4194300         0      0.00         0      0.00
+
+07:08:58 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:03 AM     all      4.41      0.00      1.57      0.05      0.00     93.97
+
+07:08:58 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:03 AM   3662584   4270800   3376860     42.09     70604    739712  15027904    123.01   3773484    222296       840
+
+07:08:58 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:03 AM   4194300         0      0.00         0      0.00
+
+07:09:03 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:08 AM     all      3.60      0.00      1.52      0.00      0.00     94.88
+
+07:09:03 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:08 AM   3669456   4277704   3369772     42.00     70616    739720  15085424    123.48   3774372    222316       440
+
+07:09:03 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:08 AM   4194300         0      0.00         0      0.00
+
+07:09:08 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:13 AM     all      2.23      0.00      0.51      0.10      0.00     97.16
+
+07:09:08 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:13 AM   3670072   4278324   3369212     42.00     70624    739720  15085456    123.48   3774544    222320       496
+
+07:09:08 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:13 AM   4194300         0      0.00         0      0.00
+
+07:09:13 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:18 AM     all      3.35      0.00      1.32      0.05      0.00     95.28
+
+07:09:13 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:18 AM   3688832   4297344   3349940     41.76     70660    739960  15116296    123.73   3777900    222576       800
+
+07:09:13 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:18 AM   4194300         0      0.00         0      0.00
+
+07:09:18 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:23 AM     all     15.13      0.00      8.13      0.71      0.00     76.03
+
+07:09:18 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:23 AM   3451168   4060268   3586012     44.70     70688    740500  16373752    134.02   3994368    223104      1548
+
+07:09:18 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:23 AM   4194300         0      0.00         0      0.00
+
+07:09:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:28 AM     all     25.04      0.00      4.39      3.31      0.00     67.26
+
+07:09:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:28 AM   3292072   3901372   3744492     46.67     70840    740532  16988196    139.05   4140512    223288      1500
+
+07:09:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:28 AM   4194300         0      0.00         0      0.00
+
+07:09:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:33 AM     all     17.82      0.00      3.65      1.93      0.00     76.60
+
+07:09:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:33 AM   3250136   3859668   3785980     47.19     71072    740536  16988204    139.05   4184276    223520      1244
+
+07:09:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:33 AM   4194300         0      0.00         0      0.00
+
+07:09:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:38 AM     all     15.24      0.00      2.13      1.47      0.00     81.15
+
+07:09:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:38 AM   3174996   3784852   3860508     48.12     71344    740548  16988204    139.05   4250568    223808       716
+
+07:09:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:38 AM   4194300         0      0.00         0      0.00
+
+07:09:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:43 AM     all      1.47      0.00      0.56      0.10      0.00     97.87
+
+07:09:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:43 AM   3175288   3785152   3860252     48.12     71352    740548  16988204    139.05   4250640    223816       760
+
+07:09:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:43 AM   4194300         0      0.00         0      0.00
+
+07:09:43 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:48 AM     all      1.47      0.00      0.51      0.05      0.00     97.97
+
+07:09:43 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:48 AM   3175288   3785168   3860308     48.12     71360    740556  16857136    137.98   4250380    223832       892
+
+07:09:43 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:48 AM   4194300         0      0.00         0      0.00
+
+07:09:48 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:53 AM     all      1.42      0.00      0.41      0.10      0.00     98.07
+
+07:09:48 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:53 AM   3175540   3785428   3860180     48.11     71368    740556  16758832    137.17   4250300    223840       484
+
+07:09:48 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:53 AM   4194300         0      0.00         0      0.00
+
+07:09:53 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:09:58 AM     all      1.98      0.00      0.66      0.05      0.00     97.31
+
+07:09:53 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:09:58 AM   3176296   3786192   3859432     48.11     71388    740556  16676912    136.50   4249444    223848       532
+
+07:09:53 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:09:58 AM   4194300         0      0.00         0      0.00
+
+07:09:58 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:03 AM     all      2.38      0.00      1.17      0.20      0.00     96.25
+
+07:09:58 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:03 AM   3185112   3795156   3850416     47.99     71396    740688  16672156    136.47   4246444    223880       712
+
+07:09:58 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:03 AM   4194300         0      0.00         0      0.00
+
+07:10:03 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:08 AM     all      2.70      0.00      1.32      0.00      0.00     95.98
+
+07:10:03 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:08 AM   3184632   3794692   3850940     48.00     71404    740696  16672156    136.47   4247388    223888       812
+
+07:10:03 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:08 AM   4194300         0      0.00         0      0.00
+
+07:10:08 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:13 AM     all      1.22      0.00      0.56      0.10      0.00     98.12
+
+07:10:08 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:13 AM   3184632   3794708   3851068     48.00     71412    740696  16639396    136.20   4247408    223904       380
+
+07:10:08 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:13 AM   4194300         0      0.00         0      0.00
+
+07:10:13 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:18 AM     all      1.52      0.00      0.41      0.10      0.00     97.97
+
+07:10:13 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:18 AM   3184632   3794720   3851052     48.00     71420    740700  16639396    136.20   4247408    223916       424
+
+07:10:13 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:18 AM   4194300         0      0.00         0      0.00
+
+07:10:18 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:23 AM     all      1.37      0.00      0.46      0.00      0.00     98.17
+
+07:10:18 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:23 AM   3184632   3794732   3851040     48.00     71428    740704  16623016    136.06   4247380    223928       376
+
+07:10:18 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:23 AM   4194300         0      0.00         0      0.00
+
+07:10:23 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:28 AM     all      1.98      0.00      0.71      0.10      0.00     97.20
+
+07:10:23 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:28 AM   3184184   3794292   3851540     48.01     71436    740704  16565672    135.59   4246572    223936       428
+
+07:10:23 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:28 AM   4194300         0      0.00         0      0.00
+
+07:10:28 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:33 AM     all      4.05      0.00      1.98      0.10      0.00     93.87
+
+07:10:28 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:33 AM   3179684   3789804   3855936     48.06     71444    740708  16557480    135.53   4246524    223948       428
+
+07:10:28 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:33 AM   4194300         0      0.00         0      0.00
+
+07:10:33 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:38 AM     all      2.34      0.00      1.42      0.00      0.00     96.24
+
+07:10:33 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:38 AM   3187824   3797948   3847836     47.96     71452    740712  16557480    135.53   4247372    223960       476
+
+07:10:33 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:38 AM   4194300         0      0.00         0      0.00
+
+07:10:38 AM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+07:10:43 AM     all      4.57      0.00      1.67      0.10      0.00     93.66
+
+07:10:38 AM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+07:10:43 AM   3161872   3772012   3873756     48.28     71460    740728  16562404    135.57   4250488    223976       804
+
+07:10:38 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+07:10:43 AM   4194300         0      0.00         0      0.00

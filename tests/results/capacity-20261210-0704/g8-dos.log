@@ -1,0 +1,64 @@
+
+ Stack g8-dos CREATE_FAILED 
+
+2026-12-10 07:09:04Z [g8-dos]: CREATE_IN_PROGRESS  Stack CREATE started
+2026-12-10 07:09:04Z [g8-dos.secgroup]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:05Z [g8-dos.secgroup]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:05Z [g8-dos.net]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:05Z [g8-dos.net]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:06Z [g8-dos.subnet]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:06Z [g8-dos.subnet]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:06Z [g8-dos.victim_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:06Z [g8-dos.attacker_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:06Z [g8-dos.defender_port]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:06Z [g8-dos.victim_port]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:07Z [g8-dos.victim]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:07Z [g8-dos.attacker_port]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:07Z [g8-dos.defender_port]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:07Z [g8-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:07Z [g8-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:08Z [g8-dos.attacker]: CREATE_FAILED  ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:08Z [g8-dos.attacker]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:09Z [g8-dos.defender]: CREATE_FAILED  ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:09Z [g8-dos.defender]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:10Z [g8-dos.defender]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:11Z [g8-dos.attacker]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:13Z [g8-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:15Z [g8-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:15Z [g8-dos.defender]: CREATE_FAILED  ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:15Z [g8-dos.defender]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:16Z [g8-dos.attacker]: CREATE_FAILED  ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:16Z [g8-dos.attacker]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:17Z [g8-dos.defender]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:18Z [g8-dos.attacker]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:23Z [g8-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:23Z [g8-dos.victim]: CREATE_COMPLETE  state changed
+2026-12-10 07:09:24Z [g8-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:24Z [g8-dos.defender]: CREATE_FAILED  ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:24Z [g8-dos.defender]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:25Z [g8-dos.defender]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:25Z [g8-dos.attacker]: CREATE_FAILED  ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:25Z [g8-dos.attacker]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:27Z [g8-dos.attacker]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:35Z [g8-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:36Z [g8-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:37Z [g8-dos.defender]: CREATE_FAILED  ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:37Z [g8-dos.defender]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:38Z [g8-dos.attacker]: CREATE_FAILED  ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:38Z [g8-dos.attacker]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:39Z [g8-dos.defender]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:39Z [g8-dos.attacker]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:56Z [g8-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:57Z [g8-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:09:57Z [g8-dos.defender]: CREATE_FAILED  ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:57Z [g8-dos.defender]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:58Z [g8-dos.attacker]: CREATE_FAILED  ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:09:58Z [g8-dos.attacker]: DELETE_IN_PROGRESS  state changed
+2026-12-10 07:09:58Z [g8-dos.defender]: DELETE_COMPLETE  state changed
+2026-12-10 07:09:59Z [g8-dos.attacker]: DELETE_COMPLETE  state changed
+2026-12-10 07:10:31Z [g8-dos.defender]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:10:33Z [g8-dos.attacker]: CREATE_IN_PROGRESS  state changed
+2026-12-10 07:10:33Z [g8-dos.defender]: CREATE_FAILED  ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:10:33Z [g8-dos]: CREATE_FAILED  Resource CREATE failed: ResourceInError: resources.defender: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:10:34Z [g8-dos.attacker]: CREATE_FAILED  ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
+2026-12-10 07:10:34Z [g8-dos]: CREATE_FAILED  Resource CREATE failed: ResourceInError: resources.attacker: Went to status ERROR due to "Message: No valid host was found. , Code: 500"
